@@ -22,7 +22,7 @@ export default function Footer() {
             <ul className="space-y-2 text-sm">
               {REGIONS.slice(0, 6).map((region) => (
                 <li key={region.slug}>
-                  <Link href={`/${region.slug}`} className="hover:text-white">
+                  <Link prefetch={false} href={`/${region.slug}`} className="hover:text-white">
                     {region.name}
                   </Link>
                 </li>
@@ -32,12 +32,12 @@ export default function Footer() {
           <div>
             <h4 className="text-white font-semibold mb-4">Links</h4>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/directory" className="hover:text-white">Browse Directory</Link></li>
-              {HAS_LIST_YOUR_BUSINESS && <li><Link href="/list-your-business" className="hover:text-white">Add my lawyer</Link></li>}
-              <li><Link href="/pricing" className="hover:text-white">Pricing</Link></li>
-              <li><Link href="/owner/login" className="hover:text-white">Owner Login</Link></li>
-              <li><Link href="/terms" className="hover:text-white">Terms of Service</Link></li>
-              <li><Link href="/privacy" className="hover:text-white">Privacy Policy</Link></li>
+              <li><Link prefetch={false} href="/directory" className="hover:text-white">Browse Directory</Link></li>
+              {HAS_LIST_YOUR_BUSINESS && <li><Link prefetch={false} href="/list-your-business" className="hover:text-white">Add my lawyer</Link></li>}
+              <li><Link prefetch={false} href="/pricing" className="hover:text-white">Pricing</Link></li>
+              <li><Link prefetch={false} href="/owner/login" className="hover:text-white">Owner Login</Link></li>
+              <li><Link prefetch={false} href="/terms" className="hover:text-white">Terms of Service</Link></li>
+              <li><Link prefetch={false} href="/privacy" className="hover:text-white">Privacy Policy</Link></li>
             </ul>
           </div>
           <div>
