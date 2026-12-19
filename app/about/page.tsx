@@ -74,8 +74,8 @@ export default function AboutPage() {
           .
         </p>
         <p>
-          See our <Link href="/terms" className="underline">Terms</Link> and{" "}
-          <Link href="/privacy" className="underline">Privacy Policy</Link> for details.
+          See our <Link prefetch={false} href="/terms" className="underline">Terms</Link> and{" "}
+          <Link prefetch={false} href="/privacy" className="underline">Privacy Policy</Link> for details.
         </p>
       </section>
     </div>
